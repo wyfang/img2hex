@@ -2,7 +2,7 @@
 
 在浏览器中把图片转换为 4 位灰度十六进制数据，并将数据重新渲染为可调颜色的像素预览。
 
-[在线使用](https://wangyifang.com/web/img2hex/) · [参考项目](https://github.com/robertgallup/python-bmp2hex) · [English](./README.en.md)
+[在线使用](https://play.wangyifang.com/img2hex/) · [参考项目](https://github.com/robertgallup/python-bmp2hex) · [English](./README.en.md)
 
 ![img2hex 界面](https://github.com/wyfang/img2hex/assets/17900420/5272104c-75c9-4266-ab19-cafa7d74746e)
 
